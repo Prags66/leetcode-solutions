@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2027-01-01T12:13:47.939Z",
+  "updatedAt": "2027-01-01T12:14:05.990Z",
   "problems": [
     {
       "frontendId": "48",
@@ -44,6 +44,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.cpp",
           "sha": "4ed1b623ced35b77a7f3591f49ae8211bc963924",
           "lastSyncedAt": "2027-01-01T12:13:27.861Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "73",
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "problemName": "0073-set-matrix-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+      "folderPath": "0073-set-matrix-zeroes/",
+      "readmePath": "0073-set-matrix-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0073-set-matrix-zeroes.cpp",
+          "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
+          "sha": "5b678f5ec5bd837aa05096fce2b42cdbe4e78d1a",
+          "lastSyncedAt": "2027-01-01T12:14:05.990Z"
         }
       ]
     }
