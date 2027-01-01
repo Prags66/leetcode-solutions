@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T16:44:40.063Z",
+  "updatedAt": "2027-01-01T16:45:37.821Z",
   "problems": [
     {
       "frontendId": "15",
@@ -83,7 +83,7 @@
           "filename": "0031-next-permutation.cpp",
           "path": "0031-next-permutation/0031-next-permutation.cpp",
           "sha": "0f35dac762793c2e2ef046ee6c37943831031c60",
-          "lastSyncedAt": "2027-01-01T12:31:50.523Z"
+          "lastSyncedAt": "2027-01-01T16:45:37.821Z"
         }
       ]
     },
