@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T12:09:50.762Z",
+  "updatedAt": "2027-01-01T12:10:45.990Z",
   "problems": [
+    {
+      "frontendId": "119",
+      "title": "Pascal's Triangle II",
+      "slug": "pascals-triangle-ii",
+      "problemName": "0119-pascals-triangle-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle-ii/",
+      "folderPath": "0119-pascals-triangle-ii/",
+      "readmePath": "0119-pascals-triangle-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0119-pascals-triangle-ii.cpp",
+          "path": "0119-pascals-triangle-ii/0119-pascals-triangle-ii.cpp",
+          "sha": "632a62e13c042aaf038be24268d1b56e1ff9df36",
+          "lastSyncedAt": "2027-01-01T12:10:45.990Z"
+        }
+      ]
+    },
     {
       "frontendId": "152",
       "title": "Maximum Product Subarray",
