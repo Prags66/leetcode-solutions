@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2027-01-01T12:15:26.300Z",
+  "updatedAt": "2027-01-01T12:28:00.950Z",
   "problems": [
     {
       "frontendId": "53",
@@ -103,7 +103,7 @@
           "filename": "0152-maximum-product-subarray.cpp",
           "path": "0152-maximum-product-subarray/0152-maximum-product-subarray.cpp",
           "sha": "09eb5d5d551aa5e65c6524d5dc9aa6720e710983",
-          "lastSyncedAt": "2027-01-01T12:09:37.993Z"
+          "lastSyncedAt": "2027-01-01T12:28:00.950Z"
         }
       ]
     }
