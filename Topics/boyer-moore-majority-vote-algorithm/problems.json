@@ -5,7 +5,7 @@
     "name": "Boyer–Moore Majority Vote Algorithm",
     "tagId": "122032"
   },
-  "updatedAt": "2027-01-01T12:32:47.869Z",
+  "updatedAt": "2027-01-01T16:44:46.072Z",
   "problems": [
     {
       "frontendId": "169",
@@ -43,7 +43,7 @@
           "filename": "0229-majority-element-ii.cpp",
           "path": "0229-majority-element-ii/0229-majority-element-ii.cpp",
           "sha": "80aed3b8f7321722ec510db9a52aadca7f82ab6f",
-          "lastSyncedAt": "2027-01-01T12:29:38.377Z"
+          "lastSyncedAt": "2027-01-01T16:44:46.072Z"
         }
       ]
     }
