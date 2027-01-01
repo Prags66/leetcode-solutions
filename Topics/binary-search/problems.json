@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T12:28:09.951Z",
+  "updatedAt": "2027-01-01T12:34:47.859Z",
   "problems": [
     {
       "frontendId": "349",
@@ -43,7 +43,7 @@
           "filename": "0350-intersection-of-two-arrays-ii.cpp",
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.cpp",
           "sha": "5eee22a651301689d0154b529d437907ae749952",
-          "lastSyncedAt": "2027-01-01T12:17:49.579Z"
+          "lastSyncedAt": "2027-01-01T12:34:47.859Z"
         }
       ]
     },
