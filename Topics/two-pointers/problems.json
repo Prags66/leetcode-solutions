@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T12:11:38.456Z",
+  "updatedAt": "2027-01-01T12:11:57.064Z",
   "problems": [
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "0015-3sum/",
+      "readmePath": "0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0015-3sum.cpp",
+          "path": "0015-3sum/0015-3sum.cpp",
+          "sha": "a5ce52ebbdb3ca5d9d3f85f556a35c4d49257777",
+          "lastSyncedAt": "2027-01-01T12:11:57.064Z"
+        }
+      ]
+    },
     {
       "frontendId": "18",
       "title": "4Sum",
