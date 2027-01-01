@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2027-01-01T12:15:13.669Z",
+  "updatedAt": "2027-01-01T12:15:26.300Z",
   "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "0053-maximum-subarray/",
+      "readmePath": "0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0053-maximum-subarray.cpp",
+          "path": "0053-maximum-subarray/0053-maximum-subarray.cpp",
+          "sha": "c256b9adcc3625ac3d84b6a08e898c3291a6a14e",
+          "lastSyncedAt": "2027-01-01T12:15:26.300Z"
+        }
+      ]
+    },
     {
       "frontendId": "118",
       "title": "Pascal's Triangle",
