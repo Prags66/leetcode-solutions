@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T12:29:38.377Z",
+  "updatedAt": "2027-01-01T12:30:00.479Z",
   "problems": [
     {
       "frontendId": "1",
@@ -263,7 +263,7 @@
           "filename": "0118-pascals-triangle.cpp",
           "path": "0118-pascals-triangle/0118-pascals-triangle.cpp",
           "sha": "84dd27368c671b8733f3f78c8f0090e68069c128",
-          "lastSyncedAt": "2027-01-01T12:12:48.928Z"
+          "lastSyncedAt": "2027-01-01T12:30:00.479Z"
         }
       ]
     },
