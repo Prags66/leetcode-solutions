@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-01T12:17:49.579Z",
+  "updatedAt": "2027-01-01T12:18:21.263Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0229-majority-element-ii/0229-majority-element-ii.cpp",
           "sha": "80aed3b8f7321722ec510db9a52aadca7f82ab6f",
           "lastSyncedAt": "2027-01-01T12:12:13.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "0349-intersection-of-two-arrays/",
+      "readmePath": "0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0349-intersection-of-two-arrays.cpp",
+          "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
+          "sha": "d5495402155980a9b339479f59301b378d9b8538",
+          "lastSyncedAt": "2027-01-01T12:18:21.263Z"
         }
       ]
     },
