@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T12:09:37.993Z",
+  "updatedAt": "2027-01-01T12:09:50.762Z",
   "problems": [
     {
       "frontendId": "152",
@@ -24,6 +24,26 @@
           "path": "0152-maximum-product-subarray/0152-maximum-product-subarray.cpp",
           "sha": "09eb5d5d551aa5e65c6524d5dc9aa6720e710983",
           "lastSyncedAt": "2027-01-01T12:09:37.993Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "problemName": "0493-reverse-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+      "folderPath": "0493-reverse-pairs/",
+      "readmePath": "0493-reverse-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0493-reverse-pairs.cpp",
+          "path": "0493-reverse-pairs/0493-reverse-pairs.cpp",
+          "sha": "2b1f5f32caacf513936395daa7cef92fd29379ad",
+          "lastSyncedAt": "2027-01-01T12:09:50.762Z"
         }
       ]
     },
