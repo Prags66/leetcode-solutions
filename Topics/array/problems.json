@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T12:13:06.964Z",
+  "updatedAt": "2027-01-01T12:13:27.861Z",
   "problems": [
     {
       "frontendId": "15",
@@ -44,6 +44,26 @@
           "path": "0018-4sum/0018-4sum.cpp",
           "sha": "f45bb2ce50234fb384d0e3d5c8cb6f101f9ada8e",
           "lastSyncedAt": "2027-01-01T12:11:38.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "problemName": "0054-spiral-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+      "folderPath": "0054-spiral-matrix/",
+      "readmePath": "0054-spiral-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0054-spiral-matrix.cpp",
+          "path": "0054-spiral-matrix/0054-spiral-matrix.cpp",
+          "sha": "4ed1b623ced35b77a7f3591f49ae8211bc963924",
+          "lastSyncedAt": "2027-01-01T12:13:27.861Z"
         }
       ]
     },
